@@ -2,17 +2,17 @@
 
 Official Homebrew formulae for ZacharyZell's open-source macOS apps.
 
-## GlassGrid You (`v1.7.0`, Build `13`)
+## GlassGrid You (`v1.8.0`, Build `14`)
 
 Native Swift 6 & Liquid Glass macOS Multiview client for YouTube, YouTube TV, and 18 streaming services.
 
-### Install from MIT Source
+### Install from MIT Source (Sandbox-Clean & Node-Free)
 
-Requires macOS 14.0+, Xcode 16+, and Node 20+ (used to bundle the embedded Stream Deck plugin). Because Swift Package Manager resolves `sparkle-project/Sparkle` from GitHub during the first build, pass `HOMEBREW_NO_SANDBOX=1`:
+Requires macOS 14.0+ and Xcode 16+. Sparkle `2.10.1` (`XCFramework`) is staged locally inside Homebrew's build sandbox so `brew install` compiles offline cleanly without `HOMEBREW_NO_SANDBOX=1` or Node:
 
 ```bash
 brew tap ZacharyZell/tap
-HOMEBREW_NO_SANDBOX=1 brew install glassgrid-you
+brew install glassgrid-you
 ```
 
 To expose `GlassGrid You.app` in `/Applications`:
@@ -23,4 +23,4 @@ ln -sf "$(brew --prefix)/opt/glassgrid-you/GlassGrid You.app" "/Applications/Gla
 
 ### Pre-Built Signed & Apple-Notarized `.dmg` (`$12` One-Time)
 
-Prefer a pre-built, Developer ID–signed, Apple-notarized Universal `.dmg` with Sparkle 2 automatic updates? Get it at [glassgridyou.com](https://glassgridyou.com/#pricing).
+Prefer a pre-built, Developer ID–signed, Apple-notarized Universal `.dmg` with Sparkle 2 automatic updates and 1-click Stream Deck / Raycast plugins? Get it at [glassgridyou.com](https://glassgridyou.com/#pricing).
