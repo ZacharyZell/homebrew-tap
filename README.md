@@ -2,7 +2,7 @@
 
 Official Homebrew formulae for ZacharyZell's open-source macOS apps.
 
-## GlassGrid You (`v1.8.0`, Build `14`)
+## GlassGrid You (`v1.9.0`, Build `15`)
 
 Native Swift 6 & Liquid Glass macOS Multiview client for YouTube, YouTube TV, and 18 streaming services.
 
